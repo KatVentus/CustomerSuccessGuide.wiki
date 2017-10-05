@@ -1,4 +1,4 @@
-### Service Level Definitions
+## Definitions
 Due to the nature and scope of requests that we receive, we have classified our service levels into four categories.
 
 ### Severity 1 (Critical)
@@ -13,7 +13,7 @@ There is a partial, non-critical loss of use of the service with medium-to-low i
 ### Severity 4 (Cosmetic)
 Inquiry regarding a routine technical issue; information requested on application capabilities, navigation or configuration; bug affecting a small number of users.  Acceptable workaround available.
 
-### Service Level based on package
+## Service Level based on package
 
 ### Basic Plan
 
