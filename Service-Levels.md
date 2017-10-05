@@ -1,4 +1,3 @@
-## Service Levels
 
 Due to the nature and scope of requests that we receive, we have classified our service levels into four categories.
 
